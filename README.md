@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Srikar Reddy
 
-<!--
-**srikarporeddy/srikarporeddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical software projects and keep my GitHub focused on clean code, useful experiments, and work I can safely share publicly.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full-stack application development
+- Data-driven tools and automation
+- Personal finance and productivity workflows
+
+## Profile Hygiene
+
+- Public repositories should not contain secrets, tokens, local data, or private configuration.
+- Git is configured on my Mac to use SSH for GitHub operations.
+- Local credentials are stored through the macOS keychain/GitHub CLI flow.
+
+## Links
+
+- GitHub: [@srikarporeddy](https://github.com/srikarporeddy)
